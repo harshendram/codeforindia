@@ -1,0 +1,12 @@
+{
+  "name": "suraksha",
+  "private": true,
+  "description": "Agentic, consent-first care for an aging parent: watch, voice companion and family coordination.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev:web": "npm --prefix web run dev",
+    "build:web": "npm --prefix web run build",
+    "lint:web": "npm --prefix web run lint",
+    "typecheck:web": "npm --prefix web run typecheck"
+  }
+}

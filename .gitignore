@@ -1,0 +1,42 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+out/
+next-env.d.ts
+web/tsconfig.tsbuildinfo
+*.log
+
+# Python
+**/.venv/
+**/__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets and local config (examples are committed)
+.env
+.env.*
+!.env.example
+!.env.local.example
+local.properties
+
+# AWS CDK
+infra/cdk.out/
+infra/cdk-outputs.json
+
+# Android / Kotlin
+.gradle/
+wear-os/**/build/
+wear-os/.artifacts/
+.kotlin/
+*.aar
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
