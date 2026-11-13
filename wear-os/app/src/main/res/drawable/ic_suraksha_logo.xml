@@ -1,0 +1,25 @@
+<!--
+  Suraksha's mark: a shield with a heartbeat through it.
+  The same geometry the website draws (ShieldGlyph, 28x28 grid), so the wrist and the web
+  show one logo rather than two drawings of the same idea.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="28"
+    android:viewportHeight="28">
+
+    <path
+        android:pathData="M14,2.5 L24,6 L24,13.6 C24,19.2 20,23.8 14,25.5 C8,23.8 4,19.2 4,13.6 L4,6 Z"
+        android:strokeWidth="1.9"
+        android:strokeColor="#5EEAD4"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M9.2,14.1 L11.5,14.1 L12.9,10.9 L14.9,16.9 L16.4,14.1 L18.8,14.1"
+        android:strokeWidth="2.1"
+        android:strokeColor="#F87171"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+</vector>
