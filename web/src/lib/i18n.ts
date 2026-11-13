@@ -1,0 +1,80 @@
+import type { SurakshaLanguage } from "./surakshaTypes";
+
+const STRINGS = {
+  talk: { "hi-IN": "बोलिए", "en-IN": "Talk" },
+  listening: { "hi-IN": "सुन रही हूँ… बोलकर फिर से दबाएँ", "en-IN": "Listening… tap again when you're done" },
+  thinking: { "hi-IN": "सोच रही हूँ…", "en-IN": "Thinking…" },
+  typeHere: { "hi-IN": "यहाँ लिखें…", "en-IN": "Type here…" },
+  send: { "hi-IN": "भेजें", "en-IN": "Send" },
+  imOkay: { "hi-IN": "मैं ठीक हूँ", "en-IN": "I'm okay" },
+  done: { "hi-IN": "हो गया", "en-IN": "Done" },
+  yes: { "hi-IN": "हाँ", "en-IN": "Yes" },
+  no: { "hi-IN": "नहीं", "en-IN": "No" },
+  okay: { "hi-IN": "ठीक है", "en-IN": "Okay" },
+  startSuraksha: { "hi-IN": "Suraksha शुरू करें", "en-IN": "Start Suraksha" },
+  startHint: {
+    "hi-IN": "एक बार दबाएँ ताकि Suraksha बोल सके।",
+    "en-IN": "Tap once so Suraksha can speak out loud.",
+  },
+  tapToHear: { "hi-IN": "सुनने के लिए दबाएँ", "en-IN": "Tap to hear" },
+  hearAgain: { "hi-IN": "Suraksha को फिर सुनें", "en-IN": "Tap to hear Suraksha" },
+  checkIn: { "hi-IN": "आज का हाल", "en-IN": "Today's check-in" },
+  checkInSub: { "hi-IN": "आपकी अपनी बातचीत", "en-IN": "Your own conversation" },
+  yourTurn: { "hi-IN": "आपकी बारी — बोलिए या चुनिए", "en-IN": "Your turn — speak or tap a chip" },
+  talkSub: { "hi-IN": "फिर रुक जाइए — अपने आप चली जाएगी", "en-IN": "Then pause — it sends for you" },
+  typeInstead: { "hi-IN": "या यहाँ लिखिए…", "en-IN": "Or type instead…" },
+  onWatch: { "hi-IN": "घड़ी पर", "en-IN": "On her watch" },
+  watchLive: {
+    "hi-IN": "अभी घड़ी पर बातचीत हो रही है",
+    "en-IN": "A conversation is happening on her watch",
+  },
+  privacy: { "hi-IN": "Suraksha ने मेरे बारे में क्या बताया", "en-IN": "What Suraksha shared about me" },
+  confirmRule: { "hi-IN": "क्या यह सही है?", "en-IN": "Is this right?" },
+  notHeard: {
+    "hi-IN": "माफ़ कीजिए, सुनाई नहीं दिया। फिर से बोलिए या लिख दीजिए।",
+    "en-IN": "Sorry, I didn't catch that. Please try again or type.",
+  },
+  micBlocked: { "hi-IN": "माइक की अनुमति नहीं मिली।", "en-IN": "Microphone permission was denied." },
+  goodMorning: { "hi-IN": "सुप्रभात", "en-IN": "Good morning" },
+  reminder: { "hi-IN": "याद दिलाना", "en-IN": "Reminder" },
+  checkingIn: { "hi-IN": "Suraksha पूछ रही है", "en-IN": "Suraksha is checking in" },
+  question: { "hi-IN": "Suraksha का सवाल", "en-IN": "A question from Suraksha" },
+  noteFromFamily: { "hi-IN": "परिवार का संदेश", "en-IN": "A note from family" },
+  update: { "hi-IN": "खबर", "en-IN": "Update" },
+  allowed: { "hi-IN": "बताया", "en-IN": "Shared" },
+  blocked: { "hi-IN": "रोका", "en-IN": "Blocked" },
+  yourRules: { "hi-IN": "आपके नियम", "en-IN": "Your rules" },
+  alwaysRules: { "hi-IN": "हमेशा लागू", "en-IN": "Always in place" },
+  revoke: { "hi-IN": "हटाएँ", "en-IN": "Remove" },
+  nothingShared: { "hi-IN": "अभी तक किसी को कुछ नहीं बताया गया।", "en-IN": "Nothing has been shared with anyone yet." },
+  back: { "hi-IN": "वापस", "en-IN": "Back" },
+  goodEvening: { "hi-IN": "शुभ संध्या", "en-IN": "Good evening" },
+  medicineCheck: { "hi-IN": "दवा ली?", "en-IN": "Did you take it?" },
+  todaysMedicines: { "hi-IN": "आज की दवाएँ", "en-IN": "Today's medicines" },
+  taken: { "hi-IN": "ले ली", "en-IN": "Taken" },
+  allMedicinesTaken: { "hi-IN": "आज की सारी दवाएँ हो गईं।", "en-IN": "All of today's medicines are done." },
+  whatSurakshaRemembers: { "hi-IN": "Suraksha को क्या याद है", "en-IN": "What Suraksha remembers" },
+  remembersHint: {
+    "hi-IN": "आपने जो बताया, वही। यह सिर्फ़ आपके लिए है — परिवार इसे नहीं देख सकता।",
+    "en-IN": "Only what you told it. This is yours — your family cannot see it.",
+  },
+  forget: { "hi-IN": "भूल जाओ", "en-IN": "Forget" },
+  prescription: { "hi-IN": "आपका पर्चा", "en-IN": "Your prescription" },
+  addPrescription: { "hi-IN": "पर्चे की फ़ोटो भेजें", "en-IN": "Send a photo of a prescription" },
+  prescriptionHint: {
+    "hi-IN": "Suraksha दवाएँ पढ़कर रिमाइंडर सुझाएगी। आपके हाँ कहने पर ही लगेंगे।",
+    "en-IN": "Suraksha reads the medicines and suggests reminders. Nothing is set until you say yes.",
+  },
+  reading: { "hi-IN": "पर्चा पढ़ रही हूँ…", "en-IN": "Reading the prescription…" },
+  setReminders: { "hi-IN": "हाँ, याद दिलाना", "en-IN": "Yes, remind me" },
+  notNow: { "hi-IN": "अभी नहीं", "en-IN": "Not now" },
+  asNeeded: { "hi-IN": "ज़रूरत पर", "en-IN": "As needed" },
+  timeToSet: { "hi-IN": "समय तय करना है", "en-IN": "Time to be set" },
+  nothingRemembered: { "hi-IN": "अभी कुछ याद नहीं रखा है।", "en-IN": "Nothing remembered yet." },
+} as const;
+
+export type StringKey = keyof typeof STRINGS;
+
+export function t(key: StringKey, lang: SurakshaLanguage | undefined): string {
+  return STRINGS[key][lang ?? "hi-IN"];
+}
